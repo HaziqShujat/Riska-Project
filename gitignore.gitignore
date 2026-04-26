@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+.Python
+venv/
+.env
+.venv
+env/
+ENV/
+.venv/
+__pycache__/
+*.pyc
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# Data files (optional - if data is large)
+data/raw/*.csv
+data/processed/*.csv
+*.csv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs and databases
+*.log
+*.sqlite
+*.db
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
